@@ -1,4 +1,4 @@
-package com.markiv
+package com.safar.markiv
 
 import android.app.Application
 import com.facebook.react.PackageList
